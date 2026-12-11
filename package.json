@@ -2,7 +2,7 @@
   "name": "claude-desktop-t3",
   "displayName": "Claude Desktop T3",
   "description": "Colors-only version of Claude Desktop T3. For the full theme with custom CSS, import claude-desktop.json from the GitHub repo.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "sitefinitysteve",
   "license": "MIT",
   "engines": {
